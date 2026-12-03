@@ -30,16 +30,6 @@
     "source": "MarketWatch"
   },
   {
-    "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-    "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-    "source": "MarketWatch"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-    "source": "MarketWatch"
-  },
-  {
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
     "source": "CNBC"
@@ -47,6 +37,16 @@
   {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+    "source": "CNBC"
+  },
+  {
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+    "source": "CNBC"
+  },
+  {
+    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
     "source": "CNBC"
   }
 ]
